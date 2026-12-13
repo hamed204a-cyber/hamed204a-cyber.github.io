@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hamed204a_cyber.sanad",
+    "sha256_cert_fingerprints": ["A6:B7:80:2F:53:D2:20:ED:D0:E8:2F:C4:E4:AA:D6:16:46:92:FF:60:27:3B:E1:F5:F0:23:AD:15:EF:40:07:67"]
+  }
+}]
